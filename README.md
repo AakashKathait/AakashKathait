@@ -15,6 +15,8 @@ Mongoose
 PostgreSQL
 Prisma
 Supabase
+Python
+Fast API
 
 <!---
 AakashKathait/AakashKathait is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
