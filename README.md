@@ -1,6 +1,6 @@
 # Aakash Kathait
 
-**Full-stack software engineer** · [aakashkathait@outlook.com](mailto:aakashkathait@outlook.com)
+**Full-stack software engineer** · [aakashkathait01@gmail.com](mailto:aakashkathait01@gmail.com)
 
 I build web apps and developer tools with TypeScript and Python. I like giving people a way to check the result, from the edit history on a shared task to the Python behind a chart.
 
