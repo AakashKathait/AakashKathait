@@ -10,7 +10,7 @@ I build web apps and developer tools with TypeScript and Python. I like giving p
 
 Manage a team’s work from a Kanban board or through Claude. Both clients use the same rules for permissions and edits. If two people change a description at once, the second person can review the conflict before saving.
 
-[Explore the MCP tools](https://github.com/AakashKathait/todo-app-mcp/blob/main/backend/app/mcp_server.py) · [Read the design decisions](https://github.com/AakashKathait/todo-app-mcp/tree/main/docs/adr)
+[Try the guest board](https://task-manager-aakash.vercel.app/demo) · [Explore the MCP tools](https://github.com/AakashKathait/todo-app-mcp/blob/main/backend/app/mcp_server.py) · [Read the design decisions](https://github.com/AakashKathait/todo-app-mcp/tree/main/docs/adr)
 
 ### [jt](https://github.com/AakashKathait/jt) · Python, Ollama, macOS
 
@@ -22,7 +22,7 @@ Translate Japanese and English from the clipboard with a local language model. A
 
 Turn a CSV into an interactive chart, inspect the Python steps behind it, and export the chart with its code as a PDF.
 
-[Explore the chart builder](https://github.com/AakashKathait/csv-reports/blob/main/backend/app/services/charts.py)
+[Build a chart](https://csv-reports-aakash.vercel.app/) · [Explore the chart builder](https://github.com/AakashKathait/csv-reports/blob/main/backend/app/services/charts.py)
 
 ## Tools I use
 
